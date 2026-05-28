@@ -15,7 +15,7 @@
 |-------|----------|-------|
 | Personal | `~/.copilot/agents/*.md` | All your projects |
 | Project | `.github/agents/*.md` | Everyone on this repo |
-| Organization | `.github-private/agents/` in org repo | Entire org |
+| Organization | `awesome-copilot/agents/` in org repo | Entire org |
 
 ## Agent file anatomy
 
