@@ -805,7 +805,7 @@ env:
 - Access: Uses repository-configured MCP servers
 
 ### Organization/Enterprise-Level Agents
-- Location: `.github-private/agents/` (then move to `agents/` root)
+- Location: `awesome-copilot/agents/` (then move to `agents/` root)
 - Scope: Available across all repositories in org/enterprise
 - Access: Can configure dedicated MCP servers
 
